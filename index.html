@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Estilo DK | Estética Automotiva & Higienização Residencial - Jardim Modelo SP</title>
+  <meta name="description" content="Estilo DK Estética Automotiva e Higienização Residencial no Jardim Modelo, São Paulo - SP. Polimento, lavagem técnica, hidratação de couro, higienização de estofados, colchões e tapetes." />
+  <style>
+    :root {
+      --gold: #d4af37;
+      --gold-light: #f3e5ab;
+      --gold-dark: #aa841e;
+      --black: #09090b;
+      --card-bg: #121216;
+      --border: #27272f;
+      --text-muted: #a1a1aa;
+      --whatsapp: #25d366;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Roboto, Arial, sans-serif; }
+    body { background: var(--black); color: #fafafa; line-height: 1.6; }
+    a { text-decoration: none; color: inherit; }
+
+    /* Topbar */
+    .topbar {
+      background: linear-gradient(90deg, var(--gold-dark), var(--gold), var(--gold-dark));
+      color: #09090b;
+      text-align: center;
+      padding: 8px 16px;
+      font-size: 0.88rem;
+      font-weight: 800;
+    }
+
+    /* Header */
+    header {
+      background: rgba(9, 9, 11, 0.96);
+      border-bottom: 1px solid rgba(212, 175, 55, 0.35);
+      padding: 16px 24px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .nav-container {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo-crest {
+      border: 2px solid var(--gold);
+      color: var(--gold);
+      font-weight: 900;
+      padding: 4px 10px;
+      border-radius: 8px;
+      font-size: 1.15rem;
+      letter-spacing: 1px;
+    }
+    .logo-text strong {
+      display: block;
+      font-size: 1.15rem;
+      letter-spacing: 1px;
+      color: var(--gold-light);
+    }
+    .logo-text span {
+      display: block;
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+    }
+    .btn-header {
+      background: var(--whatsapp);
+      color: #09090b;
+      font-weight: 800;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-size: 0.92rem;
+    }
+
+    /* Hero */
+    .hero {
+      background: radial-gradient(circle at top right, rgba(212, 175, 55, 0.18), transparent 55%), var(--black);
+      padding: 64px 24px;
+      border-bottom: 1px solid var(--border);
+    }
+    .hero-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 32px;
+      align-items: center;
+    }
+    .badge-gold {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(212, 175, 55, 0.12);
+      border: 1px solid rgba(212, 175, 55, 0.4);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      margin-bottom: 18px;
+      color: var(--gold-light);
+    }
+    h1 {
+      font-size: 2.45rem;
+      line-height: 1.15;
+      margin-bottom: 16px;
+      font-weight: 900;
+    }
+    h1 strong { color: var(--gold); }
+    .hero p {
+      color: var(--text-muted);
+      font-size: 1.08rem;
+      margin-bottom: 28px;
+      max-width: 600px;
+    }
+    .cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+    .btn-primary {
+      background: var(--whatsapp);
+      color: #09090b;
+      font-weight: 800;
+      padding: 15px 26px;
+      border-radius: 10px;
+      font-size: 1.02rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .btn-gold {
+      background: transparent;
+      border: 2px solid var(--gold);
+      color: var(--gold-light);
+      font-weight: 700;
+      padding: 13px 24px;
+      border-radius: 10px;
+      font-size: 1rem;
+    }
+    .hero-card {
+      background: var(--card-bg);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      border-top: 4px solid var(--gold);
+      border-radius: 16px;
+      padding: 28px;
+    }
+    .hero-card h3 { font-size: 1.2rem; margin-bottom: 14px; color: var(--gold-light); }
+    .hero-card ul { list-style: none; display: grid; gap: 11px; color: #e4e4e7; font-size: 0.96rem; }
+    .hero-card li::before { content: "✦ "; color: var(--gold); font-weight: bold; }
+
+    /* Sections */
+    section { padding: 60px 24px; max-width: 1120px; margin: 0 auto; }
+    .section-title { text-align: center; margin-bottom: 40px; }
+    .section-title span {
+      display: inline-block;
+      color: var(--gold);
+      font-size: 0.85rem;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+    .section-title h2 { font-size: 2rem; font-weight: 800; margin-bottom: 8px; }
+    .section-title p { color: var(--text-muted); }
+
+    /* Dual Categories */
+    .dual-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+    .service-panel {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 30px;
+      transition: border-color 0.2s;
+    }
+    .service-panel:hover { border-color: var(--gold); }
+    .panel-tag {
+      display: inline-block;
+      background: var(--gold);
+      color: #09090b;
+      font-weight: 900;
+      font-size: 0.85rem;
+      padding: 4px 12px;
+      border-radius: 6px;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    .service-panel h3 {
+      font-size: 1.45rem;
+      margin-bottom: 16px;
+      color: var(--gold-light);
+    }
+    .service-list {
+      list-style: none;
+      display: grid;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .service-list li {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid #222229;
+      padding: 12px 16px;
+      border-radius: 10px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .service-list li::before {
+      content: "✔";
+      color: var(--gold);
+      font-weight: 900;
+    }
+
+    /* Differentials */
+    .diff-box {
+      background: linear-gradient(135deg, #18181f, #231e12);
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      border-radius: 18px;
+      padding: 36px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 24px;
+      text-align: center;
+    }
+    .diff-item h4 { font-size: 1.75rem; font-weight: 900; color: var(--gold); }
+    .diff-item p { font-size: 0.95rem; color: #e4e4e7; }
+
+    /* Location & Social */
+    .location-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      align-items: center;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px;
+    }
+    .location-info h3 { font-size: 1.5rem; margin-bottom: 14px; color: var(--gold-light); }
+    .location-info p { color: #d4d4d8; margin-bottom: 10px; font-size: 0.97rem; }
+    .hours-box {
+      background: rgba(212, 175, 55, 0.08);
+      border-left: 3px solid var(--gold);
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin: 14px 0 18px;
+    }
+    .hours-box strong { color: var(--gold-light); display: block; margin-bottom: 4px; }
+    .social-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .social-pill {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--border);
+      padding: 7px 14px;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      color: var(--gold-light);
+      font-weight: 600;
+    }
+    .map-frame {
+      width: 100%;
+      height: 300px;
+      border: 0;
+      border-radius: 12px;
+    }
+
+    /* Footer */
+    footer {
+      background: #050507;
+      border-top: 1px solid #1f1f26;
+      text-align: center;
+      padding: 28px 16px;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    /* Floating WhatsApp */
+    .float-wa {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: var(--whatsapp);
+      color: #09090b;
+      font-weight: 800;
+      padding: 14px 20px;
+      border-radius: 999px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.55);
+      z-index: 200;
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 768px) {
+      .hero-inner, .dual-grid, .location-grid { grid-template-columns: 1fr; }
+      h1 { font-size: 1.9rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    Jardim Modelo • Zona Norte - SP | Aberto Seg a Sáb (08h às 19h) e Domingo (09h às 17h) | WhatsApp: (11) 97523-1223
+  </div>
+
+  <header>
+    <div class="nav-container">
+      <div class="logo">
+        <div class="logo-crest">DK</div>
+        <div class="logo-text">
+          <strong>ESTILO DK</strong>
+          <span>Estética Automotiva &amp; Higienização</span>
+        </div>
+      </div>
+      <a class="btn-header" href="https://wa.me/5511975231223?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Estilo%20DK%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank">
+        WhatsApp Direto
+      </a>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div class="hero-inner">
+      <div>
+        <div class="badge-gold">✦ Cuidado Premium Automotivo &amp; Residencial</div>
+        <h1>Brilho, limpeza profunda e <strong>acabamento impecável</strong> para seu carro e sua casa</h1>
+        <p>
+          Na <strong>Estilo DK</strong> você encontra estética automotiva detalhada e higienização profissional de estofados, colchões e tapetes com atendimento inclusive aos domingos.
+        </p>
+        <div class="cta-group">
+          <a class="btn-primary" href="https://wa.me/5511975231223?text=Ol%C3%A1!%20Gostaria%20de%20pedir%20um%20or%C3%A7amento%20na%20Estilo%20DK." target="_blank">
+            Pedir Orçamento no WhatsApp
+          </a>
+          <a class="btn-gold" href="#servicos">Conhecer Serviços</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <h3>Por que escolher a Estilo DK?</h3>
+        <ul>
+          <li>Especialistas em estética automotiva e higienização residencial</li>
+          <li>Produtos profissionais seguros para pintura, couro e tecidos</li>
+          <li>Atendimento de segunda a sábado e também aos domingos</li>
+          <li>Localização fácil no Jardim Modelo (R. Astecas, 291)</li>
+          <li>Agendamento rápido e direto pelo WhatsApp</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <section id="servicos">
+    <div class="section-title">
+      <span>Nossas Especialidades</span>
+      <h2>Soluções Completas Automotivas e Residenciais</h2>
+      <p>Qualidade profissional em cada detalhe para valorizar seu veículo e renovar seus ambientes</p>
+    </div>
+
+    <div class="dual-grid">
+      <!-- Automotivo -->
+      <div class="service-panel">
+        <div class="panel-tag">Automotivos</div>
+        <h3>Estética Automotiva Completa</h3>
+        <ul class="service-list">
+          <li>Higienização Interna Completa</li>
+          <li>Lavagens Técnicas e com Enceramento</li>
+          <li>Polimento Automotivo</li>
+          <li>Lavagem do Motor a Seco</li>
+          <li>Limpeza e Hidratação de Couros</li>
+        </ul>
+        <a class="btn-primary" href="https://wa.me/5511975231223?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20de%20Est%C3%A9tica%20Automotiva%20na%20Estilo%20DK." target="_blank">
+          Orçamento Automotivo
+        </a>
+      </div>
+
+      <!-- Residencial -->
+      <div class="service-panel">
+        <div class="panel-tag">Residencial</div>
+        <h3>Higienização de Estofados</h3>
+        <ul class="service-list">
+          <li>Higienização de Sofás e Estofados</li>
+          <li>Limpeza Profunda de Colchões</li>
+          <li>Higienização de Cama Box</li>
+          <li>Limpeza de Pufs e Poltronas</li>
+          <li>Lavagem de Tapetes e Muito Mais</li>
+        </ul>
+        <a class="btn-primary" href="https://wa.me/5511975231223?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20de%20Higieniza%C3%A7%C3%A3o%20Residencial%20na%20Estilo%20DK." target="_blank">
+          Orçamento Residencial
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="diff-box">
+      <div class="diff-item">
+        <h4>Seg a Sáb</h4>
+        <p>Atendimento das 08:00 às 19:00</p>
+      </div>
+      <div class="diff-item">
+        <h4>Domingos</h4>
+        <p>Aberto das 09:00 às 17:00</p>
+      </div>
+      <div class="diff-item">
+        <h4>2 em 1</h4>
+        <p>Estética Automotiva &amp; Higienização Residencial</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="localizacao">
+    <div class="location-grid">
+      <div class="location-info">
+        <h3>Endereço, Horários e Redes</h3>
+        <p><strong>Estilo DK Estética Automotiva &amp; Higienização</strong></p>
+        <p>R. Astecas, 291 - Jardim Modelo, São Paulo - SP • CEP 02262-040</p>
+        <p><strong>WhatsApp Principal:</strong> (11) 97523-1223</p>
+        <p><strong>Telefone / WhatsApp 2:</strong> (11) 94015-1720</p>
+
+        <div class="hours-box">
+          <strong>Horário de Funcionamento:</strong>
+          Segunda a Sábado: 08:00 às 19:00<br />
+          Domingo: 09:00 às 17:00
+        </div>
+
+        <div class="social-row">
+          <a class="social-pill" href="https://instagram.com/estilodkestetica" target="_blank">📸 @estilodkestetica</a>
+          <span class="social-pill">👍 Estilo DK Estética</span>
+        </div>
+
+        <a class="btn-primary" href="https://wa.me/5511975231223?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20Estilo%20DK." target="_blank">
+          Agendar pelo WhatsApp
+        </a>
+      </div>
+      <div>
+        <iframe
+          class="map-frame"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=R.+Astecas,+291+-+Jardim+Modelo,+Sao+Paulo+-+SP,+02262-040&output=embed">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Estilo DK Estética Automotiva &amp; Higienização • R. Astecas, 291 - Jardim Modelo, São Paulo - SP • Todos os direitos reservados.
+  </footer>
+
+  <a class="float-wa" href="https://wa.me/5511975231223?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Estilo%20DK%20e%20quero%20um%20or%C3%A7amento." target="_blank">
+    💬 Orçamento WhatsApp
+  </a>
+
+</body>
+</html>
